@@ -10,8 +10,8 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0B2545?style=for-the-badge&logo=vercel&logoColor=white)](https://mahirah-awan-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
-[![Email](https://img.shields.io/badge/Email-E4572E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahirah-awan)
+[![Email](https://img.shields.io/badge/Email-E4572E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mmahirahawan2020@gmail.com)
 
 </div>
 
@@ -80,6 +80,9 @@
 
 - [Week 1 to 2](https://github.com/MA-AI-2006/Zyroo-Internship-AIML) · [Task 2](https://github.com/MA-AI-2006/Zyroo-Internship-AIML-Task2) · [Task 3](https://github.com/MA-AI-2006/Zyroo-Internship-AIML-Task3)
 
+**Intern at Decode Lab**: hands-on project work, including a full-stack project.
+ 
+- [Project 2](https://github.com/MA-AI-2006/REPLACE-WITH-PROJECT-2-REPO-NAME) · [Project 3](https://github.com/MA-AI-2006/REPLACE-WITH-PROJECT-3-REPO-NAME) · [Full Stack Project](https://github.com/MA-AI-2006/REPLACE-WITH-FULL-STACK-REPO-NAME)
 ---
 
 ## 📊 GitHub Stats
@@ -91,6 +94,8 @@
 
 <br/>
 
+<img src="./profile-summary-card-output/default/3-stats.svg" width="48%" />
+<img src="./profile-summary-card-output/default/2-most-commit-language.svg" width="48%" />
 <img src="https://streak-stats.demolab.com/?user=MA-AI-2006&background=FFF8EC&ring=E4572E&fire=F2A900&currStreakLabel=0B2545&sideLabels=0B2545&currStreakNum=0B2545&sideNums=0B2545&dates=13A89E&border=F2A900" alt="GitHub Streak" />
 
 </div>
