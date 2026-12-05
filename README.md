@@ -89,11 +89,6 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=MA-AI-2006&show_icons=true&hide_border=false&bg_color=FFF8EC&title_color=E4572E&text_color=0B2545&icon_color=F2A900&border_color=F2A900" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MA-AI-2006&layout=compact&bg_color=FFF8EC&title_color=E4572E&text_color=0B2545&border_color=F2A900" alt="Top Languages" />
-
-<br/>
-
 <img src="./profile-summary-card-output/default/3-stats.svg" width="48%" />
 <img src="./profile-summary-card-output/default/2-most-commit-language.svg" width="48%" />
 <img src="https://streak-stats.demolab.com/?user=MA-AI-2006&background=FFF8EC&ring=E4572E&fire=F2A900&currStreakLabel=0B2545&sideLabels=0B2545&currStreakNum=0B2545&sideNums=0B2545&dates=13A89E&border=F2A900" alt="GitHub Streak" />
